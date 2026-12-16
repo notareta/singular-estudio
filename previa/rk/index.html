@@ -47,6 +47,11 @@ h1 .rk{font-size:.62em;background:var(--verm);color:#fff;-webkit-text-stroke:0;p
 .esteira .eng{position:absolute;top:50%;width:54px;height:54px;margin-top:-27px;animation:gira 3s linear infinite}
 .esteira .eng.a{left:calc(var(--lado) - 10px)}.esteira .eng.b{right:calc(var(--lado) - 10px);animation-direction:reverse}
 @keyframes gira{to{transform:rotate(360deg)}}
+.desfile{position:relative;height:clamp(96px,14vw,150px);margin:18px calc(var(--lado)*-1) 0;overflow:hidden}
+.desfile .fila{position:absolute;bottom:0;display:flex;gap:16px;width:max-content;animation:desfila 38s linear infinite}
+.desfile img{height:clamp(86px,13vw,138px);width:auto;aspect-ratio:1;object-fit:cover;border:3px solid var(--tinta);border-radius:12px;box-shadow:0 4px 0 var(--tinta);background:#fff}
+@keyframes desfila{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.desfile + .esteira{margin-top:0}
 .sob{display:grid;gap:18px;padding:26px var(--lado) 10px;grid-template-columns:1fr}
 .sob p.slogan{font:600 clamp(19px,2.4vw,24px)/1.35 var(--c);max-width:30ch}
 .nota{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--cinza)}
@@ -154,6 +159,7 @@ footer{padding:26px var(--lado) 90px;font-size:13px;color:var(--cinza);display:f
   <h1 aria-label="Fábrica de Brinquedos RK">
     <span class="l" style="color:var(--azul);animation-delay:.05s">B</span><span class="l" style="color:var(--verm);animation-delay:.12s">R</span><span class="l" style="color:var(--amar);animation-delay:.19s">I</span><span class="l" style="color:var(--verde);animation-delay:.26s">N</span><span class="l" style="color:var(--azul);animation-delay:.33s">Q</span><span class="l" style="color:var(--lar);animation-delay:.4s">U</span><span class="l" style="color:var(--verm);animation-delay:.47s">E</span><span class="l" style="color:var(--amar);animation-delay:.54s">D</span><span class="l" style="color:var(--verde);animation-delay:.61s">O</span><span class="l" style="color:var(--azul);animation-delay:.68s">S</span><span class="l rk" style="animation-delay:.85s">RK</span>
   </h1>
+  <div class="desfile" aria-hidden="true"><div class="fila"><img src="img/stitch.jpg" alt="" width="140" height="140" loading="eager"><img src="img/sonic.jpg" alt="" width="140" height="140" loading="eager"><img src="img/chefinho.jpg" alt="" width="140" height="140" loading="eager"><img src="img/minecraft.jpg" alt="" width="140" height="140" loading="eager"><img src="img/futebol.jpg" alt="" width="140" height="140" loading="eager"><img src="img/carros.jpg" alt="" width="140" height="140" loading="eager"><img src="img/jardim.jpg" alt="" width="140" height="140" loading="eager"><img src="img/princesas.jpg" alt="" width="140" height="140" loading="eager"><img src="img/stitch.jpg" alt="" width="140" height="140" loading="eager"><img src="img/sonic.jpg" alt="" width="140" height="140" loading="eager"><img src="img/chefinho.jpg" alt="" width="140" height="140" loading="eager"><img src="img/minecraft.jpg" alt="" width="140" height="140" loading="eager"><img src="img/futebol.jpg" alt="" width="140" height="140" loading="eager"><img src="img/carros.jpg" alt="" width="140" height="140" loading="eager"><img src="img/jardim.jpg" alt="" width="140" height="140" loading="eager"><img src="img/princesas.jpg" alt="" width="140" height="140" loading="eager"></div></div>
   <div class="esteira" aria-hidden="true">
     <svg class="eng a" viewBox="0 0 100 100"><use href="#engr" fill="#2FA53A"/></svg>
     <svg class="eng b" viewBox="0 0 100 100"><use href="#engr" fill="#FF7A1A"/></svg>
