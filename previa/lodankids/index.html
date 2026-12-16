@@ -4,184 +4,192 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lodan Kids · Espaço para eventos em Cotia</title>
-<meta name="description" content="Espaço para festas em Cotia, com brinquedão para as crianças e salão para os adultos. Consulte sua data pelo WhatsApp.">
+<meta name="description" content="Espaço para eventos em Cotia, com brinquedão para as crianças e salão para os adultos. Consulte sua data pelo WhatsApp.">
 <meta name="robots" content="noindex">
+<meta property="og:title" content="Lodan Kids · Espaço para eventos em Cotia">
+<meta property="og:description" content="Eles brincam. Vocês conversam. Prévia feita pela Singular Estúdio.">
+<meta property="og:image" content="https://xn--singularestdio-vrb.com/previa/lodankids/fachada.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--fundo:#eff9f7;--sup:#dfefec;--texto:#0d1917;--suave:#4b5c59;--linha:#c8d8d5;--marca:#01a192;--logo:#2fbfae;
---azul:#1f6fd1;--amarelo:#ffc928;--vermelho:#e8423a;--verde:#4fb23a;--h:Fredoka,system-ui,sans-serif;--b:Nunito,system-ui,sans-serif}
+:root{--fundo:#eff9f7;--texto:#0d1917;--suave:#4b5c59;--linha:#c8d8d5;--marca:#01a192;--logo:#2fbfae;
+--azul:#1f6fd1;--amarelo:#ffc928;--vermelho:#e8423a;--verde:#4fb23a;--laranja:#ff8a1f;--h:Fredoka,system-ui,sans-serif;--b:Nunito,system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--fundo);color:var(--texto);font:400 17px/1.55 var(--b);-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%;height:auto;display:block}
+body{background:var(--fundo);color:var(--texto);font:400 17px/1.55 var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(18px,5vw,40px)}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:16px clamp(18px,5vw,40px)}
-.marca{display:flex;gap:10px;align-items:center;font:700 22px var(--h);text-decoration:none}
-.marca i{width:30px;height:38px;display:block}
-.bt{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;background:var(--texto);color:#fff;font:600 16px var(--h);text-decoration:none;border:0;cursor:pointer}
-.bt.s{background:transparent;color:var(--texto);box-shadow:inset 0 0 0 2px var(--texto)}
-.bt:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
-.lados{position:relative;margin:8px clamp(10px,3vw,28px) 0;border-radius:28px;overflow:hidden;height:min(62vh,560px);min-height:380px;user-select:none;touch-action:pan-y;background:#fff}
-.lado{position:absolute;inset:0}
-.lado svg{position:absolute;bottom:0;height:88%}
-.deles svg{left:0;width:var(--corte,50%)}
-.voces svg{left:var(--corte,50%);width:calc(100% - var(--corte,50%))}
-.deles{background:linear-gradient(#bfeee8,#e9fbf8)}
-.voces{background:linear-gradient(#fff6e6,#fffdf8);clip-path:inset(0 0 0 var(--corte,50%))}
-.rot{position:absolute;top:18px;padding:8px 14px;border-radius:999px;font:600 14px var(--h);background:#fffffff2}
-.deles .rot{left:18px}.voces .rot{right:18px}
-.fio{position:absolute;top:0;bottom:0;left:var(--corte,50%);width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 0 1px #0002}
-.puxa{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#fff;border:0;box-shadow:0 6px 20px #0003;cursor:ew-resize;display:grid;place-items:center;font:700 18px var(--h);z-index:2}
-.puxa:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
-.x{position:absolute;left:0;right:0;bottom:0;padding:clamp(18px,4vw,36px);background:linear-gradient(transparent,#0d1917d9 45%);color:#fff;pointer-events:none}
-.x h1{font:700 clamp(34px,6vw,64px)/1.02 var(--h);letter-spacing:-.01em;max-width:13ch}
-.x p{margin-top:10px;max-width:46ch;font-size:clamp(15px,2vw,18px);opacity:.95}
-.abre{padding:8px clamp(18px,5vw,40px) 18px}
-.abre h1{font:700 clamp(36px,6.4vw,68px)/1.02 var(--h);letter-spacing:-.01em;max-width:16ch}
-.abre p{margin-top:10px;max-width:52ch;color:var(--suave);font-size:clamp(16px,2vw,19px)}
-.abaixo{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:20px clamp(18px,5vw,40px) 0}
-.nota{font:600 15px var(--b);color:var(--suave)}
-.nota b{color:var(--texto)}
-section{padding:clamp(56px,9vw,96px) 0 0}
-h2{font:700 clamp(28px,4.4vw,44px)/1.08 var(--h);max-width:20ch}
-.sub{color:var(--suave);margin-top:10px;max-width:56ch}
-.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:28px}
-.item{background:#fff;border-radius:20px;padding:22px;border:1px solid var(--linha)}
-.item b{display:block;font:600 19px var(--h);margin:10px 0 4px}
+.previa{background:var(--texto);color:#fff;font:600 12px var(--b);text-align:center;padding:7px 12px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(18px,5vw,40px)}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px clamp(18px,5vw,40px);max-width:1160px;margin:0 auto}
+header.top .loc{font:600 14px var(--b);color:var(--suave)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:999px;background:var(--texto);color:#fff;font:600 16px var(--h);text-decoration:none;border:0;cursor:pointer}
+.bt.s{background:#fff;color:var(--texto);box-shadow:inset 0 0 0 2px var(--texto);padding:11px 18px;font-size:15px}
+.bt:focus-visible,button:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+/* primeira tela: o nome gigante, como na placa */
+.palco{position:relative;max-width:1160px;margin:0 auto;padding:clamp(8px,2vw,20px) clamp(18px,5vw,40px) 0}
+.nome{font:700 clamp(78px,16.5vw,210px)/.86 var(--h);letter-spacing:-.025em;display:flex;flex-wrap:wrap;column-gap:.16em}
+.nome span{display:inline-flex}
+.nome i{font-style:normal;display:inline-block;transform-origin:50% 100%}
+.l1 i{color:var(--azul)}
+.l2 i:nth-child(1){color:#2c8a22}.l2 i:nth-child(2){color:#c27400}.l2 i:nth-child(3){color:#d4560a}.l2 i:nth-child(4){color:#d1342b}
+.nome i{text-shadow:.035em .045em 0 var(--amarelo)}
+@keyframes sobe{from{transform:translateY(.5em) scale(.9);opacity:0}to{transform:none;opacity:1}}
+@keyframes boia{0%,100%{transform:translateY(0)}50%{transform:translateY(-.04em)}}
+.nome i{animation:sobe .7s cubic-bezier(.2,1.4,.4,1) both,boia 3.2s ease-in-out infinite;animation-delay:calc(var(--n)*70ms),calc(900ms + var(--n)*240ms)}
+.baixo{display:grid;grid-template-columns:1fr minmax(280px,420px);gap:clamp(24px,5vw,60px);align-items:start;margin-top:clamp(14px,2.4vw,28px)}
+h1{font:700 clamp(30px,4.4vw,52px)/1.02 var(--h);letter-spacing:-.01em}
+h1 .b{color:var(--marca)}
+.sub{color:var(--suave);font-size:clamp(17px,1.8vw,19px);max-width:44ch;margin-top:14px}
+.acoes{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:24px}
+.nota{font:600 15px/1.35 var(--b);color:var(--suave)}.nota b{color:var(--texto)}
+.estrelas{color:#8a5600;letter-spacing:2px}
+.foto{position:relative;margin-top:-12px}
+.foto figure{border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -28px #0d191780;transform:rotate(2deg);border:6px solid #fff;background:#cfe}
+.foto figcaption{position:absolute;left:16px;bottom:16px;background:#fffffff0;border-radius:999px;padding:7px 13px;font:600 13px var(--b)}
+.balao{position:absolute;width:var(--t,54px);aspect-ratio:5/6;border-radius:50% 50% 48% 48%/56% 56% 44% 44%;background:var(--c);box-shadow:inset -8px -10px 0 #0000001a;z-index:2}
+.balao::after{content:"";position:absolute;left:50%;top:100%;width:1.5px;height:70px;background:#0d191755}
+.balao::before{content:"";position:absolute;left:calc(50% - 5px);top:98%;border:5px solid transparent;border-top:7px solid var(--c)}
+.b1{--c:var(--azul);--t:60px;left:-22px;top:18%}.b3{--c:var(--vermelho);--t:44px;right:-16px;top:46%}
+@keyframes flutua{0%,100%{translate:0 0}50%{translate:0 -14px}}
+.balao{animation:flutua 3.4s ease-in-out infinite}.b3{animation-delay:-1.7s}
+/* dois lados */
+section{padding:clamp(64px,9vw,110px) 0 0}
+h2{font:700 clamp(30px,4.6vw,48px)/1.05 var(--h);max-width:20ch}
+.sub2{color:var(--suave);margin-top:10px;max-width:60ch}
+.lados{display:flex;gap:14px;margin-top:30px;height:clamp(420px,56vw,560px)}
+.lado{position:relative;flex:1;min-width:0;border-radius:26px;overflow:hidden;border:0;padding:0;cursor:pointer;background:#ccc;transition:flex-grow .7s cubic-bezier(.2,.8,.2,1);text-align:left;color:#fff;font:inherit}
+.lado.on{flex-grow:2.3;cursor:default}
+.lado img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lado .txt{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(transparent,#0d1917eb 58%)}
+.lado .tag{display:inline-block;font:600 13px var(--h);padding:6px 12px;border-radius:999px;background:var(--c);color:var(--texto)}
+.lado b{display:block;font:700 clamp(22px,2.6vw,30px)/1.1 var(--h);margin-top:10px}
+.lado .d{display:block;margin-top:6px;font-size:15.5px;line-height:1.45;opacity:0;max-height:0;overflow:hidden;transition:opacity .5s .2s,max-height .5s}
+.lado.on .d{opacity:.95;max-height:140px}
+.troca{margin-top:14px;color:var(--suave);font-size:15px}
+/* falas */
+.falas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:30px}
+blockquote{background:#fff;border-radius:22px;padding:30px 26px 24px;border:1px solid var(--linha);font:500 19px/1.45 var(--h);position:relative}
+blockquote::before{content:"“";position:absolute;top:-4px;left:20px;font:700 60px/1 var(--h);color:var(--c)}
+blockquote small{display:block;margin-top:14px;font:600 13px var(--b);color:var(--suave)}
+/* espaço */
+.espaco{display:grid;grid-template-columns:1fr;gap:16px;margin-top:30px;align-items:stretch}
+.tira{border-radius:24px;overflow:hidden;position:relative;min-height:400px;background:#dde}
+.tira img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tira span{position:absolute;left:12px;bottom:12px;background:#fffffff0;border-radius:999px;padding:6px 12px;font:600 13px var(--b)}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:980px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.item{background:#fff;border-radius:22px;padding:22px;border:1px solid var(--linha)}
+.item i{display:block;width:34px;height:34px;border-radius:50%;background:var(--c)}
+.item b{display:block;font:600 20px var(--h);margin:12px 0 4px}
 .item span{color:var(--suave);font-size:15.5px}
-.bola{width:34px;height:34px;border-radius:50%}
-.falas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:28px}
-blockquote{background:#fff;border-radius:20px;padding:24px;border:1px solid var(--linha);font:500 18px/1.45 var(--h)}
-blockquote small{display:block;margin-top:12px;font:600 13px var(--b);color:var(--suave)}
 .festas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .festas span{padding:10px 16px;border-radius:999px;background:#fff;border:1px solid var(--linha);font:600 15px var(--h)}
-form{margin-top:28px;background:#fff;border-radius:24px;padding:clamp(20px,4vw,32px);border:1px solid var(--linha);display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+/* data */
+form{margin-top:28px;background:#fff;border-radius:26px;padding:clamp(20px,4vw,34px);border:1px solid var(--linha);display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 label{font:600 14px var(--b);color:var(--suave)}
-input,select{display:block;width:100%;margin-top:6px;padding:14px;border-radius:12px;border:1px solid #9fb3af;font:400 16px var(--b);background:var(--fundo);color:var(--texto)}
+input,select{display:block;width:100%;margin-top:6px;padding:14px;border-radius:12px;border:1px solid #8fa5a1;font:400 16px var(--b);background:var(--fundo);color:var(--texto)}
 input:focus,select:focus{outline:2px solid var(--marca);outline-offset:1px}
-form .bt{grid-column:1/-1;justify-content:center;background:var(--marca);color:#05100e;font-size:17px}
-.fim{padding:clamp(56px,9vw,96px) 0 40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--suave);font-size:15px}
-.fim b{color:var(--texto)}
-.previa{text-align:center;background:var(--texto);color:#fff;font:600 12px var(--b);padding:7px 12px}
-@keyframes pula{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@keyframes sobe{0%{transform:translateY(0)}100%{transform:translateY(-12px)}}
-.mexe{animation:pula 2.4s ease-in-out infinite}
-.mexe.b2{animation-delay:-.8s}.mexe.b3{animation-delay:-1.6s}
-.balao{animation:sobe 3s ease-in-out infinite alternate}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mexe,.balao{animation:none!important}}
+form .bt{grid-column:1/-1;background:var(--marca);color:#04120f;font-size:17px}
+.fim{padding:clamp(64px,9vw,110px) 0 40px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--suave);font-size:15px}
+.fim b{color:var(--texto)}.fim .slogan{font:700 clamp(24px,3vw,32px)/1.1 var(--h);color:var(--texto);margin-bottom:10px}
+@media (max-width:860px){
+ .baixo{grid-template-columns:1fr}.foto{margin-top:8px;max-width:440px}
+ .lados{flex-direction:column;height:auto}.lado{height:190px;flex:none;transition:height .7s cubic-bezier(.2,.8,.2,1)}.lado.on{height:440px}
+ .espaco{grid-template-columns:1fr}.tira{min-height:300px;max-width:none}.tira img{object-position:50% 30%}
+}
+@media (max-width:520px){.grade{grid-template-columns:1fr}header.top .loc{display:none}header.top{justify-content:flex-end}.b1{left:-8px}.b3{right:-6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nome i,.balao{animation:none}.lado,.lado .d{transition:none}}
 </style>
 </head>
 <body>
-<div class="previa">Prévia feita pela Singular Estúdio para o Lodan Kids</div>
+<div class="previa">Prévia feita pela Singular Estúdio para o Lodan Kids · fotos do Instagram de vocês</div>
 <header class="top">
- <a class="marca" href="#lados"><i><svg viewBox="0 0 30 38" aria-hidden="true"><ellipse cx="15" cy="13" rx="12" ry="13" fill="#1f6fd1"/><path d="M15 26l-3 3h6z" fill="#1f6fd1"/><path d="M15 29q-4 4 0 9" stroke="#0d1917" stroke-width="1.4" fill="none"/></svg></i>Lodan Kids</a>
+ <span class="loc">Espaço para eventos · Cotia (SP)</span>
  <a class="bt s" href="#data">Consultar data</a>
 </header>
 
-<div class="abre"><h1>Eles brincam. Vocês conversam.</h1><p>Espaço para eventos em Cotia, com brinquedão para as crianças e salão para os adultos. Arraste o meio para ver os dois lados da festa.</p></div>
-<div class="lados" id="lados" style="--corte:50%">
- <div class="lado deles" aria-hidden="true">
-  <svg viewBox="215 120 400 480" preserveAspectRatio="xMidYMax meet">
-   <g stroke-linecap="round" fill="none">
-    <path d="M230 600V230M400 600V230M230 230H400M230 380H400" stroke="#e8423a" stroke-width="16"/>
-    <path d="M230 490H400" stroke="#4fb23a" stroke-width="16"/>
-    <path d="M400 300H470V600" stroke="#ffc928" stroke-width="16"/>
-    <path d="M270 260Q330 300 330 370" stroke="#1f6fd1" stroke-width="14"/>
-   </g>
-   <path d="M246 246h138v120H246z" fill="#ffffff" opacity=".55"/>
-   <path d="M470 300C530 320 545 400 585 470L600 500H560C540 440 515 380 470 355Z" fill="#1f6fd1"/>
-   <rect x="250" y="500" width="330" height="100" rx="22" fill="#ffffff" stroke="#2fbfae" stroke-width="9"/>
-   <g>
-    <circle class="mexe" cx="285" cy="528" r="16" fill="#e8423a"/><circle class="mexe b2" cx="322" cy="536" r="16" fill="#ffc928"/>
-    <circle class="mexe b3" cx="359" cy="526" r="16" fill="#1f6fd1"/><circle class="mexe" cx="396" cy="534" r="16" fill="#4fb23a"/>
-    <circle class="mexe b2" cx="433" cy="526" r="16" fill="#e8423a"/><circle class="mexe b3" cx="470" cy="536" r="16" fill="#1f6fd1"/>
-    <circle class="mexe" cx="507" cy="526" r="16" fill="#ffc928"/><circle class="mexe b2" cx="544" cy="534" r="15" fill="#4fb23a"/>
-    <circle cx="300" cy="565" r="16" fill="#1f6fd1"/><circle cx="337" cy="570" r="16" fill="#4fb23a"/><circle cx="374" cy="565" r="16" fill="#e8423a"/>
-    <circle cx="411" cy="570" r="16" fill="#ffc928"/><circle cx="448" cy="565" r="16" fill="#4fb23a"/><circle cx="485" cy="570" r="16" fill="#e8423a"/><circle cx="522" cy="565" r="16" fill="#1f6fd1"/>
-   </g>
-   <g class="balao"><ellipse cx="520" cy="150" rx="32" ry="38" fill="#1f6fd1"/><path d="M520 188q-10 40 6 80" stroke="#0d1917" stroke-width="2" fill="none"/></g>
-   <g class="balao" style="animation-delay:-1.2s"><ellipse cx="575" cy="200" rx="26" ry="31" fill="#ffc928"/><path d="M575 231q8 36-4 70" stroke="#0d1917" stroke-width="2" fill="none"/></g>
-  </svg>
-  <span class="rot">O lado deles</span>
+<div class="palco" id="inicio">
+ <p class="nome" aria-label="Lodan Kids"><span class="l1" aria-hidden="true"><i style="--n:0">L</i><i style="--n:1">o</i><i style="--n:2">d</i><i style="--n:3">a</i><i style="--n:4">n</i></span><span class="l2" aria-hidden="true"><i style="--n:5">K</i><i style="--n:6">i</i><i style="--n:7">d</i><i style="--n:8">s</i></span></p>
+ <div class="baixo">
+  <div>
+   <h1>Eles brincam.<br><span class="b">Vocês conversam.</span></h1>
+   <p class="sub">Brinquedão para as crianças e salão claro para os adultos, no mesmo lugar, na Estrada da Roselândia.</p>
+   <div class="acoes">
+    <a class="bt" href="#data">Consultar minha data no WhatsApp</a>
+    <span class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><br><b>Nota 5,0 no Google</b> · 66 avaliações</span>
+   </div>
+  </div>
+  <div class="foto">
+   <span class="balao b1" aria-hidden="true"></span><span class="balao b3" aria-hidden="true"></span>
+   <figure><img src="fachada.jpg" width="640" height="640" alt="Fachada verde-água do Lodan Kids com a placa colorida e o menino segurando um balão" fetchpriority="high">
+   <figcaption>Estrada da Roselândia, 1960</figcaption></figure>
+  </div>
  </div>
- <div class="lado voces" aria-hidden="true">
-  <svg viewBox="230 100 340 480" preserveAspectRatio="xMidYMax meet">
-   <path d="M0 110Q200 170 400 110T800 110" stroke="#c8b98f" stroke-width="2" fill="none"/>
-   <g fill="#ffd36b"><circle cx="230" cy="135" r="7"/><circle cx="300" cy="134" r="7"/><circle cx="400" cy="111" r="7"/><circle cx="500" cy="128" r="7"/><circle cx="570" cy="140" r="7"/></g>
-   <rect x="330" y="240" width="140" height="10" rx="5" fill="#d9cfb8"/>
-   <rect x="355" y="200" width="90" height="40" rx="6" fill="#ffffff" stroke="#e8423a" stroke-width="4"/>
-   <rect x="367" y="168" width="66" height="34" rx="6" fill="#ffffff" stroke="#1f6fd1" stroke-width="4"/>
-   <rect x="397" y="144" width="6" height="22" fill="#ffc928"/>
-   <g fill="#ffffff" stroke="#cfc4aa" stroke-width="3">
-    <rect x="300" y="350" width="34" height="78" rx="8"/><rect x="466" y="350" width="34" height="78" rx="8"/>
-    <rect x="335" y="322" width="30" height="58" rx="8"/><rect x="435" y="322" width="30" height="58" rx="8"/>
-    <rect x="385" y="312" width="30" height="56" rx="8"/>
-   </g>
-   <ellipse cx="400" cy="420" rx="120" ry="40" fill="#ffffff" stroke="#d9cfb8" stroke-width="3"/>
-   <path d="M382 398h36l-6 18h-24z" fill="#2fbfae"/>
-   <rect x="392" y="420" width="16" height="140" fill="#d9cfb8"/>
-   <g fill="#ffffff" stroke="#cfc4aa" stroke-width="3"><rect x="280" y="450" width="40" height="110" rx="10"/><rect x="480" y="450" width="40" height="110" rx="10"/><rect x="370" y="470" width="60" height="100" rx="10"/></g>
-  </svg>
-  <span class="rot">O lado de vocês</span>
- </div>
- <div class="fio"></div>
- <button class="puxa" id="puxa" aria-label="Arraste para ver os dois lados da festa" role="slider" aria-valuemin="10" aria-valuemax="90" aria-valuenow="50">⇆</button>
-</div>
-<div class="abaixo">
- <a class="bt" href="#data">Consultar minha data no WhatsApp</a>
- <span class="nota"><b>Nota 5,0 no Google</b> · 66 avaliações</span>
 </div>
 
 <main class="wrap">
+<section aria-labelledby="t-lados">
+ <h2 id="t-lados">Os dois lados da mesma festa</h2>
+ <p class="sub2">Toque em cada lado. A ideia veio de um pai, no Google: "as crianças se divertiram muito, e nós conseguimos conversar e aproveitar a festa com elas."</p>
+ <div class="lados" id="lados">
+  <button class="lado on" style="--c:var(--amarelo)" aria-pressed="true">
+   <img src="festa.jpg" width="372" height="432" alt="Mesa de doces decorada com balões rosa e brancos sobre grama sintética" loading="lazy">
+   <span class="txt"><span class="tag">O lado deles</span><b>Festa, bolo e brinquedão</b><span class="d">A criançada corre, escorrega e cai na piscina de bolinhas enquanto a mesa espera a hora do parabéns.</span></span>
+  </button>
+  <button class="lado" style="--c:var(--logo)" aria-pressed="false">
+   <img src="salao.jpg" width="360" height="640" alt="Salão amplo e claro com mesas redondas e cadeiras brancas" loading="lazy">
+   <span class="txt"><span class="tag">O lado de vocês</span><b>Mesa, conversa e calma</b><span class="d">Salão claro e ventilado, com mesas redondas. Dá para conversar sem perder as crianças de vista.</span></span>
+  </button>
+ </div>
+ <p class="troca" aria-live="polite" id="aviso">Mostrando: o lado deles.</p>
+</section>
+
 <section aria-labelledby="t-pais">
  <h2 id="t-pais">O que os pais contam depois da festa</h2>
- <p class="sub">Trechos de avaliações públicas no Google.</p>
+ <p class="sub2">Trechos de avaliações públicas no Google.</p>
  <div class="falas">
-  <blockquote>"As crianças se divertiram muito, e nós conseguimos conversar e aproveitar a festa com elas."<small>Avaliação no Google</small></blockquote>
-  <blockquote>"O fraldário ganhou meu coração, lugar aconchegante e confortável para as mamães e bebês."<small>Avaliação no Google</small></blockquote>
-  <blockquote>"Super prestativa, flexível com o horário de entrada alem de me indicar ótimos fornecedores."<small>Avaliação no Google, sobre o atendimento da Thainá</small></blockquote>
+  <blockquote style="--c:var(--amarelo)">As crianças se divertiram muito, e nós conseguimos conversar e aproveitar a festa com elas.<small>Avaliação no Google</small></blockquote>
+  <blockquote style="--c:var(--verde)">O fraldário ganhou meu coração, lugar aconchegante e confortável para as mamães e bebês.<small>Avaliação no Google</small></blockquote>
+  <blockquote style="--c:var(--vermelho)">Super prestativa, flexível com o horário de entrada alem de me indicar ótimos fornecedores.<small>Avaliação no Google, sobre o atendimento da Thainá</small></blockquote>
  </div>
 </section>
 
 <section aria-labelledby="t-espaco">
  <h2 id="t-espaco">O que tem no espaço</h2>
- <div class="grade">
-  <div class="item"><div class="bola" style="background:var(--vermelho)"></div><b>Brinquedão</b><span>Tubos, escorregador e piscina de bolinhas para a criançada.</span></div>
-  <div class="item"><div class="bola" style="background:var(--amarelo)"></div><b>Salão claro</b><span>Amplo, bem iluminado e ventilado, com mesas para os convidados.</span></div>
-  <div class="item"><div class="bola" style="background:var(--azul)"></div><b>Cozinha e banheiros</b><span>Cozinha espaçosa e banheiros limpos, citados em várias avaliações.</span></div>
-  <div class="item"><div class="bola" style="background:var(--verde)"></div><b>Fraldário</b><span>Um canto confortável para as mães e os bebês.</span></div>
+ <div class="espaco solo">
+  <div class="grade">
+   <div class="item" style="--c:var(--vermelho)"><i></i><b>Brinquedão</b><span>Tubos, escorregador e piscina de bolinhas.</span></div>
+   <div class="item" style="--c:var(--amarelo)"><i></i><b>Salão claro</b><span>Amplo, iluminado e ventilado, com mesas redondas.</span></div>
+   <div class="item" style="--c:var(--azul)"><i></i><b>Cozinha e banheiros</b><span>Cozinha espaçosa e banheiros limpos, citados em várias avaliações.</span></div>
+   <div class="item" style="--c:var(--verde)"><i></i><b>Fraldário</b><span>Um canto confortável para as mães e os bebês.</span></div>
+  </div>
  </div>
  <div class="festas" aria-label="Tipos de evento"><span>Aniversário infantil</span><span>15 anos</span><span>Casamento</span><span>Evento da empresa</span></div>
 </section>
 
 <section aria-labelledby="t-data" id="data">
  <h2 id="t-data">Sua data está livre?</h2>
- <p class="sub">Preencha e toque no botão. A conversa abre no WhatsApp do Lodan Kids com tudo escrito. Nada fica guardado nesta página.</p>
+ <p class="sub2">Preencha e toque no botão. A conversa abre no WhatsApp do Lodan Kids com tudo escrito. Nada fica guardado nesta página.</p>
  <form id="f">
   <label>Data da festa<input type="date" name="data" required></label>
   <label>Tipo de evento<select name="tipo"><option>Aniversário infantil</option><option>15 anos</option><option>Casamento</option><option>Evento da empresa</option><option>Outro</option></select></label>
   <label>Convidados (aprox.)<input type="number" name="conv" min="1" max="500" inputmode="numeric" placeholder="Ex.: 50"></label>
-  <button class="bt" type="submit">Consultar a data no WhatsApp</button>
+  <button class="bt" type="submit">Abrir o WhatsApp com a data</button>
  </form>
 </section>
 
 <footer class="fim">
- <div><b>Lodan Kids · Espaço para eventos</b><br>Estrada da Roselândia, 1960, Cotia (SP)<br><a href="https://www.google.com/maps?cid=1974857948098998454">Ver no mapa</a></div>
+ <div><p class="slogan">Onde a diversão não tem limites!</p><b>Lodan Kids · Espaço para eventos</b><br>Estrada da Roselândia, 1960, Cotia (SP)<br><a href="https://www.google.com/maps?cid=1974857948098998454">Ver no mapa</a></div>
  <div>WhatsApp <b>(11) 93905-3135</b><br><a href="https://www.instagram.com/lodankids/">@lodankids</a></div>
 </footer>
 </main>
 
 <script>
-const L=document.getElementById('lados'),P=document.getElementById('puxa');
-let v=50,arr=false;const set=x=>{v=Math.max(10,Math.min(90,x));L.style.setProperty('--corte',v+'%');P.style.left=v+'%';P.setAttribute('aria-valuenow',Math.round(v))};
-P.addEventListener('pointerdown',e=>{arr=true;P.setPointerCapture(e.pointerId)});
-P.addEventListener('pointermove',e=>{if(!arr)return;const r=L.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)});
-P.addEventListener('pointerup',()=>arr=false);
-L.addEventListener('click',e=>{if(e.target===P)return;const r=L.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)});
-P.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')set(v-5);if(e.key==='ArrowRight')set(v+5)});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){let t=0;const a=()=>{t+=.02;set(50+Math.sin(t)*22);if(t<Math.PI*2&&!arr)requestAnimationFrame(a);else if(!arr)set(50)};setTimeout(()=>requestAnimationFrame(a),900)}
+const bs=[...document.querySelectorAll('.lado')],av=document.getElementById('aviso');
+const liga=k=>{bs.forEach((b,i)=>{b.classList.toggle('on',i===k);b.setAttribute('aria-pressed',i===k)});av.textContent='Mostrando: '+(k?'o lado de vocês.':'o lado deles.')};
+bs.forEach((b,i)=>b.addEventListener('click',()=>liga(i)));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver'in window){let feito=false;new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!feito){feito=true;setTimeout(()=>liga(1),1400);setTimeout(()=>liga(0),3800);o.disconnect()}},{threshold:.6}).observe(document.getElementById('lados'))}
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);
  const dt=d.get('data')?new Date(d.get('data')+'T12:00').toLocaleDateString('pt-BR'):'';
  const t=`Olá! Vim pelo site. Quero saber se a data ${dt} está livre.\nEvento: ${d.get('tipo')}`+(d.get('conv')?`\nConvidados: cerca de ${d.get('conv')}`:'');
