@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://xn--singularestdio-vrb.com/sitemap.xml
-
-User-agent: *
 Disallow: /previa/
+Sitemap: https://xn--singularestdio-vrb.com/sitemap.xml
