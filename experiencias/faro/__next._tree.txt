@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/1xbmwmlky4d50.css","style"]
+:HL["/_next/static/media/4497b0bfa7c3cba4-s.p.03x-kc1owbo0-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/ed6b9066eb2e8395-s.p.15j5bg11rx80g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/04qgdp1ciwygn.css","style"]
+:HL["/_next/static/chunks/0o3y1fm2r2wb6.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"faro","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"experiencias","h":96,"c":"$Q2"}]]
+0:{"b":"IeJ61Oz-8vV4D_dPnFdxn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
