@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardápio de Réveillon — exemplo | Singular Estúdio</title>
+<meta name="description" content="Exemplo de cardápio digital de réveillon com pedido e reserva pelo WhatsApp. Feito pela Singular Estúdio.">
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#0d0f14;--card:#161a22;--line:#262c38;--txt:#eef0f4;--mut:#9aa3b2;--ouro:#e8c46a;--verde:#25d366}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .aviso{background:var(--ouro);color:#1a1400;text-align:center;font-size:13px;font-weight:600;padding:8px 12px}
+  header{text-align:center;padding:40px 20px 24px;background:radial-gradient(circle at 50% 0,#2a2410 0,transparent 70%)}
+  header small{color:var(--ouro);letter-spacing:.2em;font-size:12px;font-weight:700}
+  h1{font-size:34px;line-height:1.1;margin:10px 0 8px}
+  header p{color:var(--mut);max-width:440px;margin:0 auto}
+  nav{position:sticky;top:0;z-index:5;background:rgba(13,15,20,.95);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 16px}
+  nav a{flex:none;color:var(--txt);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px}
+  nav a:focus-visible,nav a:hover{border-color:var(--ouro);color:var(--ouro)}
+  main{max-width:640px;margin:0 auto;padding:8px 16px 120px}
+  section{padding-top:28px}
+  h2{font-size:20px;margin-bottom:12px;color:var(--ouro)}
+  .item{display:flex;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+  .item h3{font-size:16px}
+  .item p{color:var(--mut);font-size:14px}
+  .preco{white-space:nowrap;font-weight:700}
+  .add{margin-top:8px;background:none;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
+  .add:hover,.add:focus-visible{border-color:var(--verde);color:var(--verde)}
+  .ceia{background:linear-gradient(135deg,#2a2410,#161a22);border-color:#5a4a1e}
+  .info{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--mut);font-size:15px}
+  .info b{color:var(--txt)}
+  .barra{position:fixed;left:0;right:0;bottom:0;background:#0d0f14;border-top:1px solid var(--line);padding:12px 16px;display:flex;gap:10px;justify-content:center}
+  .barra a{flex:1;max-width:300px;text-align:center;text-decoration:none;font-weight:700;border-radius:10px;padding:13px}
+  .pedir{background:var(--verde);color:#062b14}
+  .reservar{border:1px solid var(--ouro);color:var(--ouro)}
+  footer{text-align:center;color:var(--mut);font-size:13px;padding:24px 16px}
+  footer a{color:var(--ouro)}
+</style>
+</head>
+<body>
+<div class="aviso">Exemplo fictício para demonstração. O seu cardápio fica assim, com os seus pratos e preços.</div>
+
+<header>
+  <small>RÉVEILLON 2027</small>
+  <h1>Bar Varanda<br>do Largo</h1>
+  <p>Escolha, toque em "Adicionar" e mande o pedido pronto pelo WhatsApp. Sem aplicativo, sem taxa.</p>
+</header>
+
+<nav aria-label="Categorias">
+  <a href="#ceia">Ceia da virada</a>
+  <a href="#porcoes">Porções</a>
+  <a href="#pratos">Pratos</a>
+  <a href="#bebidas">Bebidas</a>
+  <a href="#info">Horários</a>
+</nav>
+
+<main>
+  <section id="ceia">
+    <h2>Ceia da virada (31/12)</h2>
+    <div class="item ceia"><div><h3>Mesa para 2 com ceia completa</h3><p>Entrada, prato principal, sobremesa e 1 espumante. Reserva com sinal.</p><button class="add" data-n="Mesa para 2 com ceia" data-p="290">Adicionar</button></div><span class="preco">R$ 290</span></div>
+    <div class="item ceia"><div><h3>Mesa para 4 com ceia completa</h3><p>Mesmo cardápio, mesa perto da janela para ver os fogos.</p><button class="add" data-n="Mesa para 4 com ceia" data-p="540">Adicionar</button></div><span class="preco">R$ 540</span></div>
+  </section>
+
+  <section id="porcoes">
+    <h2>Porções</h2>
+    <div class="item"><div><h3>Bolinho de bacalhau (12 un.)</h3><p>Com maionese de limão.</p><button class="add" data-n="Bolinho de bacalhau" data-p="59">Adicionar</button></div><span class="preco">R$ 59</span></div>
+    <div class="item"><div><h3>Fritas com queijo e bacon</h3><p>Serve 3 pessoas.</p><button class="add" data-n="Fritas com queijo e bacon" data-p="42">Adicionar</button></div><span class="preco">R$ 42</span></div>
+    <div class="item"><div><h3>Tábua de frios</h3><p>Queijos, salame, azeitonas e torradas.</p><button class="add" data-n="Tábua de frios" data-p="78">Adicionar</button></div><span class="preco">R$ 78</span></div>
+  </section>
+
+  <section id="pratos">
+    <h2>Pratos</h2>
+    <div class="item"><div><h3>Lombo ao molho de laranja</h3><p>Com arroz de amêndoas e farofa.</p><button class="add" data-n="Lombo ao molho de laranja" data-p="68">Adicionar</button></div><span class="preco">R$ 68</span></div>
+    <div class="item"><div><h3>Risoto de camarão</h3><p>Porção individual.</p><button class="add" data-n="Risoto de camarão" data-p="72">Adicionar</button></div><span class="preco">R$ 72</span></div>
+  </section>
+
+  <section id="bebidas">
+    <h2>Bebidas</h2>
+    <div class="item"><div><h3>Espumante nacional (750 ml)</h3><p>Gelado, com 2 taças.</p><button class="add" data-n="Espumante nacional" data-p="89">Adicionar</button></div><span class="preco">R$ 89</span></div>
+    <div class="item"><div><h3>Chopp (500 ml)</h3><p>Pilsen.</p><button class="add" data-n="Chopp 500 ml" data-p="16">Adicionar</button></div><span class="preco">R$ 16</span></div>
+    <div class="item"><div><h3>Drink da virada</h3><p>Espumante, frutas vermelhas e hortelã.</p><button class="add" data-n="Drink da virada" data-p="32">Adicionar</button></div><span class="preco">R$ 32</span></div>
+  </section>
+
+  <section id="info">
+    <h2>Horários e endereço</h2>
+    <div class="info">
+      <p><b>30/12:</b> 17h às 0h · <b>31/12:</b> 19h às 2h · <b>01/01:</b> fechado</p>
+      <p><b>Endereço:</b> aqui entra o endereço e o link do mapa do seu bar.</p>
+    </div>
+  </section>
+</main>
+
+<div class="barra">
+  <a class="pedir" id="pedir" href="#">Pedir no WhatsApp</a>
+  <a class="reservar" id="reservar" href="#">Reservar mesa</a>
+</div>
+
+<footer>Cardápio digital feito pela <a href="https://xn--singularestdio-vrb.com">Singular Estúdio</a>. Quer um assim para o seu bar ou restaurante? Toque em "Pedir no WhatsApp".</footer>
+
+<script>
+  // Demo: os botões abrem o WhatsApp da Singular. No cliente, troca-se pelo número dele.
+  const NUMERO = "5511921227482";
+  const pedido = [];
+  const wa = t => "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(t);
+  const pedir = document.getElementById("pedir");
+  function atualiza(){
+    const total = pedido.reduce((s,i)=>s+i.p,0);
+    pedir.textContent = pedido.length ? `Pedir no WhatsApp (${pedido.length}) · R$ ${total}` : "Pedir no WhatsApp";
+    pedir.href = wa(pedido.length
+      ? "Oi! Vi o cardápio de exemplo e quero um igual para o meu negócio. Itens que testei: " + pedido.map(i=>i.n).join(", ")
+      : "Oi! Vi o cardápio de réveillon de exemplo e quero um igual para o meu bar/restaurante.");
+  }
+  document.querySelectorAll(".add").forEach(b=>b.addEventListener("click",()=>{
+    pedido.push({n:b.dataset.n,p:+b.dataset.p});
+    b.textContent = "Adicionado ✓";
+    setTimeout(()=>b.textContent="Adicionar",1200);
+    atualiza();
+  }));
+  document.getElementById("reservar").href = wa("Oi! Vi o cardápio de réveillon de exemplo. Quero um com reserva de mesa para o meu negócio.");
+  atualiza();
+</script>
+</body>
+</html>
