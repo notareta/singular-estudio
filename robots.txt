@@ -1,6 +1,3 @@
-User-Agent: *
+User-agent: *
 Allow: /
-Disallow: /api/
 Disallow: /previa/
-
-Sitemap: https://xn--singularestdio-vrb.com/sitemap.xml
