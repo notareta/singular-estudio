@@ -10,7 +10,7 @@ function conta(){const k=document.querySelector('[name=tipo]:checked').value,sit
 $('f').onsubmit=e=>{e.preventDefault();const k=$('cod').value.trim().toUpperCase();cod=k==='AVA10'?k:'';conta();
  $('res').textContent=cod?'AVA10 applied. You save 10%.':k?'We don’t know that code. Check the spelling.':'Type the code your creator gave you.'};
 // o nome digitado vai para a cena final e para o pedido
-const x0=$('x4').textContent;let letras=0,pulso=0,mexeu=false;$('neg').oninput=()=>{const n=$('neg').value.trim();$('nm').textContent=n||'Maple Street Hair';$('prox').textContent=n?n+' is next.':'Your place is next.';$('n4').textContent=n||'You’d book her.';$('x4').textContent=n?'Your name on our concept project. Now picture it with your chairs, your team and your work.':x0;letras=n.length;pulso=1;sujo=true;if(!mexeu){$('p1').value=n;feito()}};
+const x0=$('x4').textContent;let letras=0,pulso=0,mexeu=false;$('neg').oninput=()=>{const n=$('neg').value.trim();$('nm').textContent=$('nf').textContent=$('na').textContent=n||'Maple Street Hair';$('prox').textContent=n?n+' is next.':'Your place is next.';$('n4').textContent=n||'You’d book her.';$('x4').textContent=n?'Your name on our concept project. Now picture it with your chairs, your team and your work.':x0;letras=n.length;pulso=1;sujo=true;if(!mexeu){$('p1').value=n;feito()}};
 // pedido: cada envio acende mais o disco
 const its=[...document.querySelectorAll('[data-i]')],cheio=e=>e.type==='file'?e.files.length>=(e.dataset.min||1):e.value.trim()!=='';let aceso=0;
 function feito(){aceso=0;for(const d of its){const e=d.querySelector('[required]'),ok=!e||cheio(e);d.classList.toggle('ok',ok);if(e&&ok)aceso++}sujo=true}
@@ -123,7 +123,7 @@ const E={b:[.560,.437,.515,.377],n0:[.50,.55,.50,.50],n1:[.325,.49,.49,.49],g0:[
 const anc=(k,f)=>{const a=E[k];return pe?naTela(f,a[2],a[3]):naTela(f,a[0],a[1])};
 const P4=pe?[[.20,.13,.36,.34],[.42,.16,.22,.40],[.62,.50,.16,.62],[.78,.80,.30,.62],[1,.30,.24,.55]]:[[.20,.30,.47,.34],[.42,.33,.27,.42],[.62,.55,.22,.64],[.78,.80,.40,.66],[1,.34,.30,.60]];
 const liga=(e,on)=>{if(e.classList.contains('on')!==on)e.classList.toggle('on',on)};
-const farol=$('farol'),topo=document.querySelector('header'),vids=[...document.querySelectorAll('.pain article')],passos=[...document.querySelectorAll('.c7 li')];let nx=0,ultimo=-1;
+const liga2=(e,on)=>{if(e.classList.contains('viva')!==on)e.classList.toggle('viva',on)};const farol=$('farol'),topo=document.querySelector('header'),vids=[...document.querySelectorAll('.pain article')],passos=[...document.querySelectorAll('.c7 li')];let nx=0,ultimo=-1;
 function passo(t){requestAnimationFrame(passo);const dt=Math.min(.05,(t-ant)/1000||.016);ant=t;
  const dy=scrollY-y;y=Math.abs(dy)>Hh*6?scrollY:y+dy*(1-Math.exp(-dt*9));if(Math.abs(dy)<.3)y=scrollY;
  let c=0;while(c<9&&y>=tops[c+1])c++;const p=cl((y-tops[c])/(tops[c+1]-tops[c])),P=i=>i<c?1:i>c?0:p;
@@ -145,7 +145,7 @@ function passo(t){requestAnimationFrame(passo);const dt=Math.min(.05,(t-ant)/100
   const rx=l.x-bx,ry=l.y-by,c=Math.cos(g),s=Math.sin(g),n=1-e;l.e.style.transform=k?`translate(${(rx*c-ry*s)*n-rx}px,${(rx*s+ry*c)*n-ry}px) rotate(${g}rad) scale(${Math.max(.01,1-e*.97)})`:'';l.e.style.opacity=k>.97?0:1}}
  mostra($('t1'),1-ss(.02,.14,p1));s1.style.setProperty('--v',1-ss(.06,.3,p1));
  const jan=(i,a,b,d,e)=>{const o=ss(a,b,P(i))*(1-ss(d,e,P(i)));mostra($('t'+(i+1)),o);sec[i].style.setProperty('--v',o);return o};
- jan(1,.10,.22,.60,.69);jan(2,.0,.10,.64,.72);jan(3,.16,.30,.66,.74);jan(4,.14,.24,.64,.73);jan(5,.06,.20,.62,.70);jan(6,.06,.18,.62,.71);jan(7,.06,.18,.60,.68);mostra($('t9'),ss(.04,.2,P(8)));sec[8].style.setProperty('--d',ss(.27,.31,P(8)));
+ liga2($('s2'),jan(1,.10,.22,.60,.69)>.6);jan(2,.0,.10,.64,.72);jan(3,.16,.30,.66,.74);jan(4,.14,.24,.64,.73);jan(5,.06,.20,.62,.70);jan(6,.06,.18,.62,.71);jan(7,.06,.18,.60,.68);mostra($('t9'),ss(.04,.2,P(8)));sec[8].style.setProperty('--d',ss(.27,.31,P(8)));
  if(c===2)vids.forEach((a,i)=>liga(a,Math.min(2,Math.floor(cl((p-.06)/.56)*3))===i));
  if(c===6)passos.forEach((a,i)=>liga(a,Math.min(3,Math.floor(cl((p-.12)/.48)*4))===i));
  liga(topo,c>8||c===8&&p>.75);
