@@ -1,27 +1,23 @@
 (()=>{
 const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
-// som: começa mudo
-const a=$('a'),som=$('som');a.volume=.7;
-som.onclick=()=>{const on=a.paused;on?a.play().catch(()=>{}):a.pause();som.textContent=on?'Sound off':'Sound on';som.setAttribute('aria-pressed',on)};
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&!a.paused)som.click()});
 // código do criador (exemplo; os reais entram com o pagamento)
 let cod='';const brl=n=>'$'+n.toLocaleString('en-US');
 function conta(){const k=document.querySelector('[name=tipo]:checked').value,site=k==='site',c=site&&cod;
- $('val').textContent=cod?'$1,350':'$1,500';$('v5').textContent=cod?'$720':'$800';
+ $('val').textContent=cod?'$720':'$800';$('v5').textContent=cod?'$1,350':'$1,500';$('vb').textContent=cod?'720':'800';$('os').textContent=cod?'$720':'$800';
  $('rt').textContent={site:'Website, first five price',video:'Cinematic video','3d':'3D'}[k];$('r1').textContent=site?'Website':'Starting price';$('r2').textContent={site:'$800',video:'$250','3d':'$1,500'}[k];
  $('rd').hidden=!c;$('rk').textContent='Code '+cod;$('r3').textContent='−$80';$('r4').textContent=site?c?'$720':'$800':{video:'From $250','3d':'From $1,500'}[k];
- $('r5').textContent=site?'Paid once, today. Then $99 a month.':'We send you one price in writing first. Nothing to pay today.';$('pg').textContent=site?'Pay securely':'Ask for my quote'}
+ $('r5').textContent=site?'Nothing to pay now. Paid once before we start, then $99 a month.':'Nothing to pay now. We send you one price in writing first.';$('pg').textContent=site?'Hold my spot':'Ask for my quote'}
 $('f').onsubmit=e=>{e.preventDefault();const k=$('cod').value.trim().toUpperCase();cod=k==='AVA10'?k:'';conta();
  $('res').textContent=cod?'AVA10 applied. You save 10%.':k?'We don’t know that code. Check the spelling.':'Type the code your creator gave you.'};
 // o nome digitado vai para a cena final e para o pedido
-let letras=0,pulso=0,mexeu=false;$('neg').oninput=()=>{const n=$('neg').value.trim();$('nm').textContent=n||'Maple Street Hair';$('prox').textContent=n?n+' is next.':'Your place is next.';letras=n.length;pulso=1;sujo=true;if(!mexeu){$('p1').value=n;feito()}};
+const x0=$('x4').textContent;let letras=0,pulso=0,mexeu=false;$('neg').oninput=()=>{const n=$('neg').value.trim();$('nm').textContent=n||'Maple Street Hair';$('prox').textContent=n?n+' is next.':'Your place is next.';$('n4').textContent=n||'You’d book her.';$('x4').textContent=n?'Your name on our concept project. Now picture it with your chairs, your team and your work.':x0;letras=n.length;pulso=1;sujo=true;if(!mexeu){$('p1').value=n;feito()}};
 // pedido: cada envio acende mais o disco
 const its=[...document.querySelectorAll('[data-i]')],cheio=e=>e.type==='file'?e.files.length>=(e.dataset.min||1):e.value.trim()!=='';let aceso=0;
 function feito(){aceso=0;for(const d of its){const e=d.querySelector('[required]'),ok=!e||cheio(e);d.classList.toggle('ok',ok);if(e&&ok)aceso++}sujo=true}
 $('ped').oninput=e=>{if(e.target.id==='p1')mexeu=true;feito();conta();$('falta').textContent=''};
 $('ped').onsubmit=e=>{e.preventDefault();const f=its.map(d=>d.querySelector('[required]')).find(x=>x&&!cheio(x));
- if(f){$('falta').textContent='Still missing: '+f.parentNode.querySelector('label').textContent.toLowerCase()+'.';f.focus();return}
- $('falta').textContent='Preview only. Nothing was sent or charged.'};
+ if(f){$('falta').textContent=f.id==='p1'?'Still missing: your business name.':'Still missing: where we text you.';f.focus();return}
+ $('falta').textContent='Preview only. Nothing was sent or charged.' /* ENVIO: ligar aqui o painel antes de publicar */};
 let sujo=true;
 // letras soltas da frase
 const L=[];document.querySelectorAll('#h b').forEach(b=>{const t=b.textContent;b.textContent='';for(const c of t){const i=document.createElement('i');i.textContent=c===' '?'\u00a0':c;b.append(i);L.push({e:i})}});
@@ -138,7 +134,7 @@ function passo(t){requestAnimationFrame(passo);const dt=Math.min(.05,(t-ant)/100
  if(fim||v.currentTime>1.05||y>12)s1.classList.remove('frio');
  mx+=(hx-mx)*(1-Math.exp(-dt*5));my+=(hy-my)*(1-Math.exp(-dt*5));
  // disco do pedido: avança o filme da abertura conforme os envios
- if(c>=8){const alvo=.35+aceso/6*4.3,d=alvo-v.currentTime;if(Math.abs(d)>.06){if(d>0){if(v.paused||v.ended){v.play().catch(()=>{})}}else if(!v.seeking){v.pause();v.currentTime=alvo}sujo=true}else if(!v.paused)v.pause()}
+ if(c>=8){const alvo=.35+aceso/2*4.3,d=alvo-v.currentTime;if(Math.abs(d)>.06){if(d>0){if(v.paused||v.ended){v.play().catch(()=>{})}}else if(!v.seeking){v.pause();v.currentTime=alvo}sujo=true}else if(!v.paused)v.pause()}
  const nAlvo=Math.max(mix(0,24,cl(P(1)*1.5)),letras?cl(10+letras*2.2,0,39):0);if(c===1){if(Math.abs(nAlvo-nx)>.02){nx+=(nAlvo-nx)*(1-Math.exp(-dt*3.2));sujo=true}if(pulso>.01){pulso*=Math.exp(-dt*4);sujo=true}}
  const naV=c===2&&p<.92;for(const a of vids){const w=a.firstElementChild;if(naV&&w.paused&&w.src&&a.classList.contains('on'))w.play().catch(()=>{});else if(!w.paused&&(!naV||!a.classList.contains('on')))w.pause()}
  if(!(sujo||dy||tocando||rosto_||p1<.02&&vm<1))return;sujo=false;
@@ -164,7 +160,7 @@ function passo(t){requestAnimationFrame(passo);const dt=Math.min(.05,(t-ant)/100
  else if(c===3){const C=[[0,...ini,pe?.62:.72],...P4];pos=ponto(C,p);ret=ss(0,.07,p)*(1-ss(.86,.97,p));claro=ss(0,.35,p)*(1-ss(.80,.95,p));pot=vivo*mix(.25,1,ss(0,.2,p))*(1-ss(.84,.96,p)*.9);bola=vivo}
  else if(c===4){const a=P4[4],g0=anc('g0',fG);pos=ponto(pe?[[0,a[1],a[2],.55],[.25,.24,.36,.62],[.5,.42,.28,.66],[.78,.55,.40,.66],[1,...g0,.9]]:[[0,a[1],a[2],.60],[.25,.30,.62,.62],[.5,.52,.30,.66],[.78,.62,.52,.66],[1,...g0,.9]],p);T1=tP;T2=tR;
   const pronto=rosto2?1:0;ret=ss(0,.10,p)*(1-ss(.925,.955,p))*pronto;claro=ss(.02,.25,p);pot=vivo*mix(.2,.80,ss(0,.2,p))*(1+ss(.84,1,p)*3);filme=ss(.925,.955,p);bola=(1-ss(.925,.955,p))*vivo;clarao=ss(.84,.94,p)*(1-ss(.945,1,p))}
- else if(c===5){x=30*cl(p*1.45);filme=1-sai;bola=ss(.80,.9,p);pos=fim_(anc('g1',fG),anc('r0',fR))}
+ else if(c===5){x=30*cl(p*1.45);filme=ss(0,.09,p)*(1-sai);bola=ss(.80,.9,p);pos=fim_(anc('g1',fG),anc('r0',fR))}
  else if(c===6){x=23*cl(p*1.3);filme=ss(0,.08,p)*(1-sai)*.9;bola=(1-ss(0,.1,p))+ss(.8,.9,p);const q=cl(x/23),a=anc('r0',fR),b=anc('r1',fR);pos=fim_([mix(a[0],b[0],q),mix(a[1],b[1],q)],anc('z0',fZ));
   // a luz visita os passos
   const u=cl((p-.12)/.48)*4,i=Math.min(3,Math.floor(u)),R=passos.map(e=>{const r=e.getBoundingClientRect();return pe?[.88,(r.top+18)/Hh]:[(r.left+14)/W,(r.top-30)/Hh]}),j=Math.max(0,i-1),w=ss(0,.35,u-i),la=[mix(R[j][0],R[i][0],w),mix(R[j][1],R[i][1],w)],on=ss(.06,.16,p),z=anc('z0',fZ),s0=anc('r0',fR);pos=[mix(mix(s0[0],la[0],on),z[0],viaja),mix(mix(s0[1],la[1],on),z[1],viaja),.6];const fa=on*(1-ss(.84,.88,p));bola=Math.max(1-on,ss(.84,.88,p));farol.style.opacity=fa;farol.style.transform=`translate(${pos[0]*W}px,${pos[1]*Hh-sec[6].querySelector('.q').getBoundingClientRect().top}px)`}
